@@ -4,11 +4,12 @@
   "private": true,
   "description": "AI Study Future Planner helps students turn a future goal into a personalized learning journey.",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "eslint",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --experimental-strip-types src/features/auth/messages.test.ts"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",
